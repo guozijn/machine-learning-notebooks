@@ -1,0 +1,600 @@
+gradient descent finds minima
+gradient descent finds minima
+positional encoding injects order
+data drives models
+language models predict next token with pytorch
+language models predict next token
+machine learning is fun
+sequence modeling with self attention
+pytorch makes research fast
+pytorch makes research fast
+loss goes down accuracy goes up
+embeddings map tokens to vectors for fun
+representations live in vector space with pytorch
+machine learning is fun
+representations live in vector space
+loss goes down accuracy goes up
+gradient descent finds minima
+representations live in vector space
+neural networks learn representations
+optimization with adam with pytorch
+attention is all you need
+autoregressive generation from prompts
+positional encoding injects order
+pytorch makes research fast
+sequence modeling with self attention
+gradient descent finds minima
+gradient descent finds minima
+attention is all you need
+we love writing notebooks
+data drives models
+embeddings map tokens to vectors
+positional encoding injects order
+pytorch makes research fast
+hello machine hello transformer
+sequence modeling with self attention
+gradient descent finds minima
+hello world
+machine learning is fun
+attention is all you need for fun
+optimization with adam
+positional encoding injects order
+hello world
+attention is all you need
+hello machine hello transformer for research
+attention weights form distributions
+autoregressive generation from prompts
+attention weights form distributions
+attention weights form distributions
+optimization with adam
+deep learning with transformers
+hello world
+gradient descent finds minima
+representations live in vector space
+pytorch makes research fast
+positional encoding injects order
+neural networks learn representations
+hello world
+models generate tokens for fun
+machine learning is fun for research
+autoregressive generation from prompts with pytorch
+embeddings map tokens to vectors for research
+neural networks learn representations
+attention is all you need
+language models predict next token
+loss goes down accuracy goes up
+attention is all you need
+embeddings map tokens to vectors
+sequence modeling with self attention
+optimization with adam
+hello world with pytorch
+embeddings map tokens to vectors
+deep learning with transformers
+language models predict next token
+machine learning is fun
+attention weights form distributions
+autoregressive generation from prompts
+machine learning is fun in notebooks
+sequence modeling with self attention
+loss goes down accuracy goes up
+we love writing notebooks
+positional encoding injects order
+autoregressive generation from prompts
+loss goes down accuracy goes up
+deep learning with transformers
+attention weights form distributions
+hello world
+embeddings map tokens to vectors
+hello world
+attention weights form distributions
+loss goes down accuracy goes up
+language models predict next token
+data drives models
+gradient descent finds minima
+representations live in vector space
+gradient descent finds minima in notebooks
+representations live in vector space with pytorch
+sequence modeling with self attention
+attention is all you need
+models generate tokens in notebooks
+machine learning is fun
+autoregressive generation from prompts for fun
+attention is all you need
+neural networks learn representations with pytorch
+sequence modeling with self attention
+optimization with adam
+attention weights form distributions
+loss goes down accuracy goes up for research
+sequence modeling with self attention
+sequence modeling with self attention for fun
+data drives models
+attention is all you need
+deep learning with transformers
+embeddings map tokens to vectors
+hello world
+hello world
+neural networks learn representations for research
+representations live in vector space
+gradient descent finds minima
+neural networks learn representations
+loss goes down accuracy goes up
+embeddings map tokens to vectors
+hey machine hey transformer for research
+gradient descent finds minima
+machine learning is fun
+hello machine hello transformer
+pytorch makes research fast in notebooks
+models generate tokens
+embeddings map tokens to vectors in notebooks
+deep learning with transformers with pytorch
+hello machine hello transformer
+positional encoding injects order
+data drives models
+autoregressive generation from prompts
+autoregressive generation from prompts
+gradient descent finds minima
+sequence modeling with self attention
+attention weights form distributions
+pytorch makes research fast
+attention weights form distributions
+optimization with adam
+models generate tokens
+sequence modeling with self attention for fun
+positional encoding injects order
+representations live in vector space
+models generate tokens
+autoregressive generation from prompts in notebooks
+models generate tokens
+machine learning is fun
+attention is all you need for fun
+machine learning is fun
+data drives models
+embeddings map tokens to vectors
+representations live in vector space
+attention is all you need
+deep learning with transformers
+gradient descent finds minima
+pytorch makes research fast
+pytorch makes research fast
+sequence modeling with self attention
+optimization with adam
+attention is all you need
+neural networks learn representations
+representations live in vector space for fun
+machine learning is fun
+optimization with adam
+autoregressive generation from prompts
+loss goes down accuracy goes up
+we love writing notebooks
+hey world
+hello world
+embeddings map tokens to vectors
+sequence modeling with self attention
+deep learning with transformers
+attention is all you need
+optimization with adam
+language models predict next token
+optimization with adam
+hello world
+gradient descent finds minima
+data drives models
+hello world
+sequence modeling with self attention with pytorch
+hello machine hello transformer
+attention is all you need
+optimization with adam
+loss goes down accuracy goes up
+gradient descent finds minima
+hi world
+autoregressive generation from prompts
+we love writing notebooks for fun
+gradient descent finds minima
+gradient descent finds minima
+positional encoding injects order
+gradient descent finds minima
+sequence modeling with self attention for research
+data drives models
+positional encoding injects order
+pytorch makes research fast
+attention is all you need
+deep learning with transformers in notebooks
+representations live in vector space
+attention weights form distributions
+we love writing notebooks for research
+pytorch makes research fast
+language models predict next token
+sequence modeling with self attention
+pytorch makes research fast
+we love writing notebooks
+neural networks learn representations
+hello machine hello transformer
+autoregressive generation from prompts
+machine learning is fun
+language models predict next token
+positional encoding injects order
+representations live in vector space
+representations live in vector space
+attention is all you need
+machine learning is fun for research
+we love writing notebooks
+we love writing notebooks
+loss goes down accuracy goes up
+loss goes down accuracy goes up
+language models predict next token
+deep learning with transformers for fun
+deep learning with transformers
+machine learning is fun
+attention weights form distributions
+machine learning is fun
+positional encoding injects order for research
+embeddings map tokens to vectors for research
+hello world
+representations live in vector space
+models generate tokens
+data drives models
+autoregressive generation from prompts
+loss goes down accuracy goes up
+models generate tokens
+hello world
+attention is all you need
+hey machine hey transformer
+data drives models
+sequence modeling with self attention
+we love writing notebooks
+we love writing notebooks
+data drives models with pytorch
+sequence modeling with self attention for fun
+attention is all you need
+positional encoding injects order
+attention weights form distributions
+hello world
+hello world
+models generate tokens
+neural networks learn representations
+optimization with adam
+loss goes down accuracy goes up in notebooks
+loss goes down accuracy goes up
+attention weights form distributions
+hello machine hello transformer
+pytorch makes research fast
+deep learning with transformers
+neural networks learn representations
+neural networks learn representations
+gradient descent finds minima
+models generate tokens for fun
+data drives models for fun
+data drives models for fun
+embeddings map tokens to vectors
+deep learning with transformers
+models generate tokens
+we love writing notebooks
+gradient descent finds minima
+autoregressive generation from prompts
+gradient descent finds minima
+models generate tokens
+attention weights form distributions
+attention weights form distributions
+deep learning with transformers
+language models predict next token
+autoregressive generation from prompts
+deep learning with transformers for fun
+attention weights form distributions for fun
+pytorch makes research fast
+positional encoding injects order
+models generate tokens
+hello machine hello transformer
+neural networks learn representations
+attention weights form distributions for fun
+language models predict next token for fun
+neural networks learn representations for research
+pytorch makes research fast
+embeddings map tokens to vectors
+loss goes down accuracy goes up for fun
+machine learning is fun
+sequence modeling with self attention
+we love writing notebooks
+data drives models
+sequence modeling with self attention
+loss goes down accuracy goes up
+positional encoding injects order
+loss goes down accuracy goes up
+autoregressive generation from prompts
+embeddings map tokens to vectors
+sequence modeling with self attention in notebooks
+autoregressive generation from prompts
+positional encoding injects order
+pytorch makes research fast
+attention weights form distributions
+embeddings map tokens to vectors
+positional encoding injects order
+attention is all you need
+language models predict next token
+data drives models
+embeddings map tokens to vectors
+gradient descent finds minima
+hello machine hello transformer in notebooks
+hello world
+optimization with adam
+models generate tokens
+language models predict next token in notebooks
+representations live in vector space
+models generate tokens
+attention weights form distributions
+data drives models for research
+representations live in vector space
+data drives models
+hello world
+optimization with adam
+attention weights form distributions
+sequence modeling with self attention with pytorch
+we love writing notebooks
+optimization with adam
+neural networks learn representations
+language models predict next token
+optimization with adam
+language models predict next token
+we love writing notebooks
+positional encoding injects order
+optimization with adam with pytorch
+hello machine hello transformer
+language models predict next token
+gradient descent finds minima
+hey world
+hello world with pytorch
+data drives models
+hello machine hello transformer
+embeddings map tokens to vectors
+we love writing notebooks
+autoregressive generation from prompts
+pytorch makes research fast
+positional encoding injects order
+optimization with adam
+hello world
+embeddings map tokens to vectors for research
+language models predict next token
+positional encoding injects order
+pytorch makes research fast
+machine learning is fun
+loss goes down accuracy goes up
+pytorch makes research fast with pytorch
+positional encoding injects order
+embeddings map tokens to vectors
+autoregressive generation from prompts
+pytorch makes research fast
+sequence modeling with self attention
+attention weights form distributions
+models generate tokens in notebooks
+deep learning with transformers
+representations live in vector space
+pytorch makes research fast
+machine learning is fun for fun
+neural networks learn representations
+autoregressive generation from prompts
+we love writing notebooks
+loss goes down accuracy goes up for research
+hello machine hello transformer
+we love writing notebooks
+pytorch makes research fast
+sequence modeling with self attention
+gradient descent finds minima in notebooks
+language models predict next token with pytorch
+neural networks learn representations
+deep learning with transformers
+representations live in vector space
+loss goes down accuracy goes up
+language models predict next token
+deep learning with transformers for research
+optimization with adam
+hello world
+representations live in vector space
+attention weights form distributions
+sequence modeling with self attention
+embeddings map tokens to vectors
+neural networks learn representations
+autoregressive generation from prompts
+language models predict next token with pytorch
+hello world
+sequence modeling with self attention
+pytorch makes research fast
+neural networks learn representations
+attention is all you need
+language models predict next token
+we love writing notebooks
+deep learning with transformers for fun
+machine learning is fun
+gradient descent finds minima
+we love writing notebooks
+neural networks learn representations
+positional encoding injects order
+positional encoding injects order
+machine learning is fun
+autoregressive generation from prompts
+optimization with adam
+neural networks learn representations
+neural networks learn representations with pytorch
+loss goes down accuracy goes up
+optimization with adam
+embeddings map tokens to vectors
+deep learning with transformers
+we love writing notebooks
+sequence modeling with self attention
+machine learning is fun
+machine learning is fun
+attention weights form distributions
+models generate tokens
+we love writing notebooks
+language models predict next token
+positional encoding injects order for research
+we love writing notebooks
+neural networks learn representations for research
+language models predict next token
+deep learning with transformers
+machine learning is fun in notebooks
+models generate tokens
+pytorch makes research fast
+deep learning with transformers
+neural networks learn representations
+machine learning is fun
+data drives models with pytorch
+data drives models
+machine learning is fun
+embeddings map tokens to vectors for fun
+models generate tokens
+representations live in vector space
+pytorch makes research fast
+attention is all you need
+hey world
+embeddings map tokens to vectors
+pytorch makes research fast with pytorch
+machine learning is fun
+pytorch makes research fast in notebooks
+autoregressive generation from prompts
+pytorch makes research fast
+language models predict next token for fun
+attention weights form distributions
+loss goes down accuracy goes up
+positional encoding injects order
+hello machine hello transformer
+hello machine hello transformer
+data drives models for research
+embeddings map tokens to vectors for research
+autoregressive generation from prompts
+loss goes down accuracy goes up
+deep learning with transformers
+attention weights form distributions
+positional encoding injects order
+hello machine hello transformer
+machine learning is fun
+models generate tokens
+attention weights form distributions
+hello machine hello transformer with pytorch
+machine learning is fun
+neural networks learn representations
+loss goes down accuracy goes up with pytorch
+embeddings map tokens to vectors
+language models predict next token
+autoregressive generation from prompts in notebooks
+language models predict next token for research
+optimization with adam
+attention is all you need
+loss goes down accuracy goes up
+hello machine hello transformer
+we love writing notebooks with pytorch
+language models predict next token
+positional encoding injects order
+embeddings map tokens to vectors
+attention is all you need
+hello machine hello transformer
+attention is all you need with pytorch
+autoregressive generation from prompts with pytorch
+models generate tokens
+representations live in vector space
+autoregressive generation from prompts
+deep learning with transformers
+neural networks learn representations for fun
+gradient descent finds minima
+attention is all you need with pytorch
+neural networks learn representations
+data drives models in notebooks
+hello machine hello transformer in notebooks
+sequence modeling with self attention
+loss goes down accuracy goes up for fun
+attention weights form distributions
+hello world
+loss goes down accuracy goes up
+autoregressive generation from prompts
+neural networks learn representations
+deep learning with transformers
+positional encoding injects order
+hello machine hello transformer for fun
+models generate tokens
+representations live in vector space
+positional encoding injects order
+representations live in vector space in notebooks
+embeddings map tokens to vectors
+hello machine hello transformer
+optimization with adam
+representations live in vector space
+deep learning with transformers
+models generate tokens
+deep learning with transformers
+attention is all you need
+hello machine hello transformer
+models generate tokens with pytorch
+models generate tokens
+pytorch makes research fast
+optimization with adam
+attention is all you need
+neural networks learn representations
+we love writing notebooks for fun
+deep learning with transformers
+we love writing notebooks
+optimization with adam
+loss goes down accuracy goes up
+data drives models
+deep learning with transformers
+hello world
+data drives models
+data drives models
+we love writing notebooks in notebooks
+attention is all you need
+optimization with adam
+data drives models
+gradient descent finds minima
+attention weights form distributions
+machine learning is fun
+attention weights form distributions
+optimization with adam
+language models predict next token
+hello machine hello transformer
+models generate tokens
+deep learning with transformers
+neural networks learn representations
+we love writing notebooks
+autoregressive generation from prompts
+optimization with adam
+attention weights form distributions
+hi machine hi transformer
+models generate tokens
+data drives models
+embeddings map tokens to vectors
+representations live in vector space
+hello world with pytorch
+gradient descent finds minima
+representations live in vector space
+gradient descent finds minima
+hello machine hello transformer
+we love writing notebooks
+language models predict next token
+hello world
+embeddings map tokens to vectors
+models generate tokens
+attention is all you need with pytorch
+models generate tokens
+pytorch makes research fast
+representations live in vector space
+we love writing notebooks
+we love writing notebooks for fun
+language models predict next token
+gradient descent finds minima
+representations live in vector space
+hello machine hello transformer
+sequence modeling with self attention for fun
+loss goes down accuracy goes up
+positional encoding injects order
+representations live in vector space
+sequence modeling with self attention
+representations live in vector space
+models generate tokens
+attention is all you need
+optimization with adam
+data drives models
+deep learning with transformers
+autoregressive generation from prompts for fun
+hello machine hello transformer for research
+machine learning is fun
+hello machine hello transformer
+neural networks learn representations
+optimization with adam for fun
+data drives models
+data drives models
